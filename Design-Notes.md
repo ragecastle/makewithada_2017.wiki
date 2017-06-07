@@ -19,11 +19,11 @@
  - Next State Group
 
 ## State List
- - Vector of State Name indexed by Natural*
-* Maybe replace with HashTable (Integer, Name)
+ - Vector of State Name indexed by Natural*  
+\* Maybe replace with HashTable (Integer, Name)
 
 ## State Name
- - Subtype String (1 ..80)
+ - Subtype String (1 .. 80)
 
 ## Functions
  - Create (Name) return Hub
