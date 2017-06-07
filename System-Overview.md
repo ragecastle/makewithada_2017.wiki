@@ -42,8 +42,8 @@ The `hub` shall listen to any incoming requests for joining the network.
 The `device` shall broadcast it's request to join the network, providing the following:
 - unique identifier
 - device name
-- current state of sensor(s) (This should include an identifier for type, discrete/int/float?)
-- current available action(s) (This should include an identifier for type, discrete/int/float?)
+- current state of sensor(s)
+- current available action(s)
 
 Upon receipt of the `device` request the `hub` shall either accept or reject the message via user input.  
 If the `hub` accepts the `device` it shall add it to the stored list of connected devices and provide a response with the following:
