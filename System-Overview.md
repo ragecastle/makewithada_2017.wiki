@@ -1,3 +1,6 @@
+# Project
+The project consists of a central `Hub` and externally connected `Devices`.  The `Hub` is a STM32F469 Discovery board that will handle the display and control of `Devices`.  The `Devices` are __TBD__ boards that will handle the monitoring/controlling of the actual "things", as well as the communication to the `Hub`.
+ 
 ## States
 The current detected state of a device within the system.
 
